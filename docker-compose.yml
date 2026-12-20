@@ -1,0 +1,10 @@
+services:
+  free-llm-router:
+    build: .
+    container_name: free-llm-router
+    ports:
+      - "127.0.0.1:8787:8787"
+    env_file:
+      - path: .env
+        required: false
+    restart: unless-stopped
